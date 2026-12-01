@@ -1,1 +1,1 @@
-oracledb>=26.1.0
+oracledb>=26.2.0
