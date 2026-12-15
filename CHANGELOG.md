@@ -5,6 +5,12 @@ All notable changes to this project. The format follows
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-15
+
+First release: Brazil's flight punctuality (ANAC's VRA data) in Oracle AI Database Free, from the raw
+files to a star schema, with utPLSQL tests and a sample load in CI. The web application that reads it
+is [aviation-otp-apex](https://github.com/Jano-Projects/aviation-otp-apex).
+
 ### Repository
 - Contributing guide, security policy, code of conduct, issue and pull request templates.
 - Dependabot keeps GitHub Actions and the Python packages up to date with one grouped pull request a month, merged
